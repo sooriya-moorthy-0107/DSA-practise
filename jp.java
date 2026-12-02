@@ -101,10 +101,20 @@ public class jp {
             System.out.println();
         }
     }
+    public static void p10(int n){
+        char ch='A';
+        for(int i=n;i>=1;i--){
+            for(int j=1;j<=i;j++){
+                char c =(char)(ch+j-1);
+                System.out.print(c);
+            }
+            System.out.println();
+        }
+    }
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        p9(n);
+        p10(n);
         sc.close();
     }
 }
