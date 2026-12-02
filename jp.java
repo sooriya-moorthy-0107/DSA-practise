@@ -91,10 +91,20 @@ public class jp {
             System.out.println();
         }
     }
+    public static void p9(int n){
+        char ch='A';
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=i;j++){
+                char c =(char)(ch+j-1);
+                System.out.print(c);
+            }
+            System.out.println();
+        }
+    }
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        p8(n);
+        p9(n);
         sc.close();
     }
 }
