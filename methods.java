@@ -14,5 +14,6 @@ public class methods {
         int a = sc.nextInt();
         int b = sc.nextInt();
         System.out.println(max(a,b));
+        sc.close();
     }
 }

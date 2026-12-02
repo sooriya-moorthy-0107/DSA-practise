@@ -95,5 +95,6 @@ public class jp {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         p8(n);
+        sc.close();
     }
 }
