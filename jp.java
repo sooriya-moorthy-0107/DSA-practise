@@ -111,10 +111,29 @@ public class jp {
             System.out.println();
         }
     }
+    public static void p11(int n){
+        char ch='A';
+        for (int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print(" ");
+            }
+            for(int j=1;j<=i;j++){
+                System.out.print(ch);
+                if(j<i){
+                    ch++;
+                }
+            }
+            for (int j=1;j<i;j++){
+                ch--;
+                System.out.print(ch);
+            }
+            System.out.println();
+        }
+    }
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        p10(n);
+        p11(n);
         sc.close();
     }
 }
