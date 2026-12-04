@@ -72,6 +72,11 @@ public static void prn(int n ){
     System.out.println(c);
 
 }
+public static int gcd(int a,int b){
+    if(b==0) return a;
+
+    return gcd(b,a%b);
+}
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -82,7 +87,9 @@ public static void prn(int n ){
 //System.out.println(arm(n));
 //System.out.println(pert(n));
 //prime(n);
-prn(n);
+//prn(n);
+int b=sc.nextInt();
+System.out.println(gcd(n,b));
         sc.close();
     }
 }
