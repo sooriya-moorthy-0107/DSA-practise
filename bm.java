@@ -10,10 +10,15 @@ public class bm {
         }
         return r;
     }
+    public static void big(int n){
+        
+    }
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        System.out.println(rev(n));
+        //pali
+       System.out.println(n==rev(n));
+        
         sc.close();
     }
 }
