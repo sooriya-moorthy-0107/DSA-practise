@@ -82,6 +82,18 @@ public static void lcm(int a,int b){
 
     System.out.println(lcm);
 }
+
+public static void div(int n){
+    int [] a =new int[n];
+    int ii=0;
+    for(int i=1;i<=n/2;i++){
+        if(n%i==0){
+            a[ii++]=i;
+        }
+    }
+    System.out.println(Arrays.toString(Arrays.copyOf(a,ii)));
+
+}
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -93,9 +105,10 @@ public static void lcm(int a,int b){
 //System.out.println(pert(n));
 //prime(n);
 //prn(n);
-int b=sc.nextInt();
+//int b=sc.nextInt();
 //System.out.println(gcd(n,b));
-lcm(n,b);
+//lcm(n,b);
+div(n);
         sc.close();
     }
 }
