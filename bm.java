@@ -31,13 +31,14 @@ return n*fact(n-1);
 
 public static boolean arm(int n){
 int re=0;
+int n0=n;
 while(n>0){
 int la=n%10;
 int l3=la*la*la;
-re=(re*10)+l3;
+re+=l3;
 n=n/10;
 }
-return (re==n)?true:false;
+return (n0==re);
 }
 
     public static void main(String[] args){
