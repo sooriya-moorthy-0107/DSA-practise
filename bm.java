@@ -77,6 +77,11 @@ public static int gcd(int a,int b){
 
     return gcd(b,a%b);
 }
+public static void lcm(int a,int b){
+    int lcm=(a*b)/gcd(a,b);
+
+    System.out.println(lcm);
+}
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -89,7 +94,8 @@ public static int gcd(int a,int b){
 //prime(n);
 //prn(n);
 int b=sc.nextInt();
-System.out.println(gcd(n,b));
+//System.out.println(gcd(n,b));
+lcm(n,b);
         sc.close();
     }
 }
