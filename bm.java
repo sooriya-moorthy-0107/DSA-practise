@@ -41,6 +41,17 @@ n=n/10;
 return (n0==re);
 }
 
+public static boolean pert(int n){
+    int s=0;
+    int n0=n;
+    for(int i=1;i<=n/2;i++){
+        if(n%i==0){
+            s+=i;
+        }
+    }
+    return (n0==s);
+}
+
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -48,7 +59,8 @@ return (n0==re);
        //System.out.println(n==rev(n));
        //big(n);
 //	System.out.println(fact(n));
-System.out.println(arm(n));
+//System.out.println(arm(n));
+System.out.println(pert(n));
         sc.close();
     }
 }
