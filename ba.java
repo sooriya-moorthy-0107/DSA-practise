@@ -16,12 +16,22 @@ public class ba {
         }
         System.out.println(s);
     }
+    public static void count(int[] a) {
+        int c = 0;
+        for (int i = 0; i < a.length; i++) {
+            if(a[i] % 2 == 1) //change 1 to 0 for even {
+                c++;
+            }
+        }
+        System.out.println(c);
+    }
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] a = toarray(n, sc);
-        sum(a);
+        //sum(a);
+        count(a);
         sc.close();
     }
 }
