@@ -52,6 +52,15 @@ public static boolean pert(int n){
     return (n0==s);
 }
 
+public static void prime(int n){
+    for(int i=2;i<=n/2;i++){
+        if(n%i==0){
+            System.out.println("false");
+            return;
+        }
+    }
+    System.out.println("true");
+}
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -60,7 +69,8 @@ public static boolean pert(int n){
        //big(n);
 //	System.out.println(fact(n));
 //System.out.println(arm(n));
-System.out.println(pert(n));
+//System.out.println(pert(n));
+prime(n);
         sc.close();
     }
 }
