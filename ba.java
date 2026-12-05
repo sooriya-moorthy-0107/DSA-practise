@@ -37,13 +37,22 @@ public class ba {
         System.out.println("sorted");
     }
 
+    public static void rev(int [] a, int n ){
+        int [] r =new int[n];
+        for (int i =0;i<n;i++){
+            r[i]=a[n-i-1];
+        }
+        System.out.println(Arrays.toString(r));
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int[] a = toarray(n, sc);
         //sum(a);
         //count(a);
-        cs(a);
+        //cs(a);
+        rev(a, n);
         sc.close();
     }
 }
