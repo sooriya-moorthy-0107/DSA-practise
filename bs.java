@@ -18,6 +18,21 @@ public class bs {
         }
         return true;
     } 
+
+   public static String lagodd(String s) {
+    for (int i = s.length() - 1; i >= 0; i--) {
+        int digit = s.charAt(i) - '0';
+        if (digit % 2 == 1) {
+            String c = s.substring(0, i + 1);
+            int start = 0;
+            while (start < c.length() - 1 && c.charAt(start) == '0') {
+                start++;
+            }//skip the zerooos;
+            return c.substring(start);
+        }
+    }
+    return "";
+}
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         //int n = sc.nextInt();
@@ -25,7 +40,8 @@ public class bs {
         //List<Character> s = Arrays.asList('h', 'e', 'l', 'l', 'o');
        // revstr(s);
        String s = sc.nextLine();
-       System.out.println(pali(s));
+       //System.out.println(pali(s));
+       System.out.println(lagodd(s));
         sc.close();
     }
     
