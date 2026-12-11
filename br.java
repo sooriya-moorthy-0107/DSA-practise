@@ -31,7 +31,16 @@ public class br {
         s.set(j,temp);
         helprevstr(s,i+1,j-1);
     }
-        
+
+    public static boolean palindrome(String s){
+        if(s==null || s.length()==0){return true;}
+        return helppali(0,s.length()-1,s);
+    }
+    public static boolean helppali(int l,int r,String s){
+        if(l>r){return true;}
+        if(s.charAt(l)!=s.charAt(r)){return false;}
+        return helppali(l+1, r-1, s);
+    }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -40,7 +49,8 @@ public class br {
        // int[] a={12,9,17};
 //        System.out.println(sumarr(a));
         //System.out.println(fib(n));
-        System.out.println(revstr( new ArrayList<>(Arrays.asList('h', 'e', 'l', 'l', 'o'))));
+        //System.out.println(revstr( new ArrayList<>(Arrays.asList('h', 'e', 'l', 'l', 'o'))));
+        System.out.println(palindrome("aabbcccdbbaa"));
         sc.close();
 
     }
