@@ -18,6 +18,19 @@ public class br {
     public static int fib(int n){
         return n<=1 ? n : fib(n-1)+fib(n-2);
     }
+
+    public static ArrayList<Character> revstr(ArrayList<Character> s){
+        if (s==null || s.size()==0 ){return s;}
+        helprevstr(s,0,s.size()-1);
+        return s;
+    }
+    public static void helprevstr(ArrayList<Character> s,int i,int j){
+        if (i>=j){return;}
+        char temp=s.get(i);
+        s.set(i,s.get(j));
+        s.set(j,temp);
+        helprevstr(s,i+1,j-1);
+    }
         
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -26,7 +39,8 @@ public class br {
         //System.out.println(recc(n));
        // int[] a={12,9,17};
 //        System.out.println(sumarr(a));
-        System.out.println(fib(n));
+        //System.out.println(fib(n));
+        System.out.println(revstr( new ArrayList<>(Arrays.asList('h', 'e', 'l', 'l', 'o'))));
         sc.close();
 
     }
