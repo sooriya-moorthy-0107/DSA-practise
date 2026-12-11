@@ -27,6 +27,7 @@ public class br {
        // int[] a={12,9,17};
 //        System.out.println(sumarr(a));
         System.out.println(fib(n));
+        sc.close();
 
     }
 }
